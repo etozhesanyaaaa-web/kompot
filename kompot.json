@@ -1,0 +1,135 @@
+{
+  "app": "kompot",
+  "version": 2,
+  "updatedAt": "2026-12-22T16:53:59.576Z",
+  "budget": {
+    "categories": [
+      {
+        "id": "daily",
+        "title": "личные расходы",
+        "amount": 20000,
+        "color": "mint"
+      },
+      {
+        "id": "subs",
+        "title": "стабилизационный фонд",
+        "amount": 1750,
+        "color": "raspberry"
+      },
+      {
+        "id": "goals",
+        "title": "мама",
+        "amount": 5000,
+        "color": "peach"
+      },
+      {
+        "id": "self",
+        "title": "обучение",
+        "amount": 16750,
+        "color": "lemon"
+      },
+      {
+        "id": "cat_5hjx8rrq64",
+        "title": "подписки и ледя",
+        "amount": 5000,
+        "color": "orange"
+      },
+      {
+        "id": "cat_obu068kf6i",
+        "title": "изучение языка",
+        "amount": 2000,
+        "color": "peach"
+      },
+      {
+        "id": "cat_dn5ahvtqjm",
+        "title": "переезд",
+        "amount": 7500,
+        "color": "orange"
+      }
+    ]
+  },
+  "plans": {
+    "cards": [
+      {
+        "id": "c_hmwxva0zdg",
+        "title": "Орловская квартира",
+        "desc": "вместе с мамой разобрать и подготовить квартиру к сдаче.",
+        "column": "later",
+        "color": "mint",
+        "deadline": "",
+        "order": 0,
+        "checklist": [],
+        "archivedAt": ""
+      },
+      {
+        "id": "c_9in5rpczjr",
+        "title": "Принести подарки на работу",
+        "desc": "",
+        "column": "now",
+        "color": "orange",
+        "deadline": "",
+        "order": 0,
+        "checklist": [],
+        "archivedAt": ""
+      },
+      {
+        "id": "c_srhg5j2mec",
+        "title": "Сформировать план дипломной работы",
+        "desc": "",
+        "column": "now",
+        "color": "currant",
+        "deadline": "",
+        "order": 1,
+        "checklist": [],
+        "archivedAt": ""
+      },
+      {
+        "id": "c_um2m6ei204",
+        "title": "Сходить к врачу по поводу зуба",
+        "desc": "который восстанавливал армянин и иногда до сих пор болит",
+        "column": "later",
+        "color": "lemon",
+        "deadline": "",
+        "order": 1,
+        "checklist": [],
+        "archivedAt": ""
+      },
+      {
+        "id": "c_bdo2h3lkt6",
+        "title": "купить шампунь",
+        "desc": "против выпадения волос и перхоти",
+        "column": "later",
+        "color": "raspberry",
+        "deadline": "",
+        "order": 2,
+        "checklist": [],
+        "archivedAt": ""
+      },
+      {
+        "id": "c_y5399fdy67",
+        "title": "api на словолёт",
+        "desc": "и нужно будет заняться режимами чтобы приложение само мешало буквы и слова",
+        "column": "now",
+        "color": "orange",
+        "deadline": "",
+        "order": 3,
+        "checklist": [],
+        "archivedAt": ""
+      }
+    ],
+    "archive": []
+  },
+  "notes": [
+    {
+      "id": "n_u2de806hiq",
+      "type": "text",
+      "title": "огнетушители Обручева",
+      "html": "1 большой зал у сцены левая сторона<div>2 большой зал сцена (нужна подставка)+</div><div>3 у технического помещения 1 этаж +</div><div>4 гримёрки +</div><div>5 электрощитовая углекислотный + огнетушитель  (нужна круглая подставка)</div><div>6 малый зал +</div><div>7 холл 2 этаж (рядом со звуковиком)+</div><div>8 коридор 2 этаж +</div><div><br></div><div>в рубке огнетушитель&nbsp;</div>",
+      "items": [],
+      "color": "raspberry",
+      "pinned": false,
+      "createdAt": "2026-12-20T22:09:42.002Z",
+      "updatedAt": "2026-12-20T22:10:21.386Z"
+    }
+  ]
+}
